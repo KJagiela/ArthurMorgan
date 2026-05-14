@@ -1,0 +1,25 @@
+.banner{
+    height: 100vh;
+
+    background-image: url('./capas.avif');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+   
+    position: relative;
+}
+.txto{
+    
+    color: rgb(0, 0, 0);
+    -webkit-text-stroke: 1px rgb(255, 255, 255);
+
+}
+.cor{
+    color:rgb(104, 12, 12);
+    -webkit-text-stroke: 2px rgb(255, 255, 255);
+}
